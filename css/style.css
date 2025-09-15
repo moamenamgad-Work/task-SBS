@@ -1,0 +1,32 @@
+section {
+  font-family: "Merriweather", serif;
+  background: linear-gradient(#0cabea, #6dd5ed, #00fad1, #6dd5ed);
+  animation: gradientBG 12s ease infinite;
+}
+
+.form {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+label {
+  color: #0cabea;
+}
+
+.btn {
+  background: linear-gradient(-45deg, #0cabea, #6dd5ed, #00fad1, #6dd5ed);
+}
+
+/* <===============transtions==================> */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
